@@ -1,7 +1,7 @@
 /* 自动生成：node scripts/generate.mjs（每天 07:27 定时任务维护，勿手改） */
 window.__FIT_DATA__ = {
  "version": 2,
- "generatedAt": "2026-11-27T23:27:26.305Z",
+ "generatedAt": "2026-11-28T23:27:25.739Z",
  "generator": "scripts/generate.mjs",
  "profile": {
   "goal": "减脂塑形",
@@ -1227,6 +1227,43 @@ window.__FIT_DATA__ = {
     }
    ],
    "notes": "循环训练是减脂利器：慢一点、做标准，比抢速度有效得多。"
+  },
+  "2026-12-26": {
+   "date": "2026-12-26",
+   "weekday": "周六",
+   "phase": "阶段 C · 提升期（第 5–6 周）",
+   "type": "长快走 · 放松",
+   "totalMinutes": 20,
+   "warmup": [
+    {
+     "name": "慢走起步",
+     "detail": "2 分钟",
+     "tip": "从日常步速开始慢慢加速"
+    }
+   ],
+   "main": [
+    {
+     "name": "快走",
+     "detail": "16 分钟",
+     "rest": "全程保持能说话的节奏",
+     "tip": "途中可以加速 2 次 × 30 秒，量力而行"
+    }
+   ],
+   "cooldown": [
+    {
+     "name": "小腿拉伸",
+     "detail": "每侧 30 秒"
+    },
+    {
+     "name": "髋部拉伸",
+     "detail": "每侧 30 秒"
+    },
+    {
+     "name": "深呼吸放松",
+     "detail": "1 分钟"
+    }
+   ],
+   "notes": "长快走是减脂的主力课，别小看它。选条舒服的路线，当散步加练。"
   }
  }
 };
