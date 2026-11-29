@@ -1,7 +1,7 @@
 /* 自动生成：node scripts/generate.mjs（每天 07:27 定时任务维护，勿手改） */
 window.__FIT_DATA__ = {
  "version": 2,
- "generatedAt": "2026-11-28T23:27:25.739Z",
+ "generatedAt": "2026-11-29T23:27:32.097Z",
  "generator": "scripts/generate.mjs",
  "profile": {
   "goal": "减脂塑形",
@@ -1264,6 +1264,27 @@ window.__FIT_DATA__ = {
     }
    ],
    "notes": "长快走是减脂的主力课，别小看它。选条舒服的路线，当散步加练。"
+  },
+  "2026-12-27": {
+   "date": "2026-12-27",
+   "weekday": "周日",
+   "phase": "阶段 C · 提升期（第 5–6 周）",
+   "type": "休息日 · 周小结",
+   "isRest": true,
+   "totalMinutes": 0,
+   "recovery": "完全休息。晚上 20:00 在「每周总结」页看看本周总结和下周建议；页面打开着就会自动生成。",
+   "optional": [
+    {
+     "name": "轻松散步",
+     "detail": "10 分钟（可选）",
+     "tip": "小区或公园慢节奏"
+    },
+    {
+     "name": "全身拉伸",
+     "detail": "5 分钟（可选）",
+     "tip": "重点：小腿、大腿、髋部"
+    }
+   ]
   }
  }
 };
